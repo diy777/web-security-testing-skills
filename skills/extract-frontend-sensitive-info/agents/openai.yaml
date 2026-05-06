@@ -1,0 +1,7 @@
+interface:
+  display_name: "Frontend Sensitive Info"
+  short_description: "Find hardcoded frontend secrets and exposed configs"
+  default_prompt: "Use $extract-frontend-sensitive-info to inspect this target's frontend assets for exposed secrets and risky client-side crypto."
+
+policy:
+  allow_implicit_invocation: true

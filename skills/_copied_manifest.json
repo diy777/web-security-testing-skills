@@ -1,0 +1,207 @@
+﻿[
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\xss-cross-site-scripting",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\xss-cross-site-scripting"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\exploit-xss",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\exploit-xss"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\sqli-sql-injection",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\sqli-sql-injection"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\exploit-sqli",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\exploit-sqli"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\nosql-injection",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\nosql-injection"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\cmdi-command-injection",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\cmdi-command-injection"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\expression-language-injection",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\expression-language-injection"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\ssti-server-side-template-injection",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\ssti-server-side-template-injection"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\jndi-injection",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\jndi-injection"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\xslt-injection",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\xslt-injection"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\crlf-injection",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\crlf-injection"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\email-header-injection",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\email-header-injection"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\ssrf-server-side-request-forgery",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\ssrf-server-side-request-forgery"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\xxe-xml-external-entity",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\xxe-xml-external-entity"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\dns-rebinding-attacks",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\dns-rebinding-attacks"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\http-host-header-attacks",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\http-host-header-attacks"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\http-parameter-pollution",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\http-parameter-pollution"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\request-smuggling",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\request-smuggling"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\http2-specific-attacks",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\http2-specific-attacks"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\authbypass-authentication-flaws",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\authbypass-authentication-flaws"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\jwt-oauth-token-attacks",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\jwt-oauth-token-attacks"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\oauth-oidc-misconfiguration",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\oauth-oidc-misconfiguration"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\saml-sso-assertion-attacks",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\saml-sso-assertion-attacks"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\api-auth-and-jwt-abuse",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\api-auth-and-jwt-abuse"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\csrf-cross-site-request-forgery",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\csrf-cross-site-request-forgery"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\cors-cross-origin-misconfiguration",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\cors-cross-origin-misconfiguration"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\clickjacking",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\clickjacking"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\upload-insecure-files",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\upload-insecure-files"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\exploit-file-download",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\exploit-file-download"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\exploit-lfi",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\exploit-lfi"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\path-traversal-lfi",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\path-traversal-lfi"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\insecure-source-code-management",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\insecure-source-code-management"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\extract-frontend-sensitive-info",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\extract-frontend-sensitive-info"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\graphql-and-hidden-parameters",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\graphql-and-hidden-parameters"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\dangling-markup-injection",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\dangling-markup-injection"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\csp-bypass-advanced",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\csp-bypass-advanced"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\open-redirect",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\open-redirect"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\csv-formula-injection",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\csv-formula-injection"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\waf-bypass-techniques",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\waf-bypass-techniques"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\unauthorized-access-common-services",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\unauthorized-access-common-services"
+    },
+    {
+        "source":  "C:\\Users\\zhang\\.codex\\skills\\subdomain-takeover",
+        "status":  "copied",
+        "destination":  "Z:\\工作\\codex\\4yue1\\skills分类备份\\历史已存在漏洞\\subdomain-takeover"
+    }
+]

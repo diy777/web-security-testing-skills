@@ -1,0 +1,9 @@
+{
+  "args": [
+    "-y",
+    "chrome-devtools-mcp@latest"
+  ],
+  "command": "npx",
+  "enabled": true,
+  "type": "stdio"
+}
